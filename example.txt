@@ -1,2 +1,6 @@
 This is my first file in technical and this is chaithanya 
+types of VCS:
+1.Locial VCS
+2.centralised VCS
+3.Distributed VCS
 
